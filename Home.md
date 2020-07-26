@@ -8,7 +8,7 @@ Arma3Powershell is a module published to help reduce the effort and time it take
 
 ### To get started:
 
-* Ensure the dedicated server prerequesites are installed
+* [Ensure the dedicated server prerequisites are installed](https://github.com/CaiusAjiz/Arma3Powershell/wiki#ensure-the-dedicated-server-prerequesites-are-installed)
 * Install the PowerShell module
 * Create an Arma3 Server with New-Arma3Server
 * Run the server
