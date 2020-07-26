@@ -12,3 +12,9 @@ Arma3Powershell is a module published to help reduce the effort and time it take
 * Install the PowerShell module
 * Create an Arma3 Server with New-Arma3Server
 * Run the server
+
+
+### Ensure the dedicated server prerequesites are installed
+[Install DirectX](https://www.microsoft.com/en-ca/download/details.aspx?id=35) - Otherwise you get a set of XAPOFX1_5.dll is missing errors at server start.
+
+[Install Visual C++ redist](https://www.microsoft.com/en-us/download/details.aspx?id=40784) - Otherwise you get VCOMP120.DLL was not found errors at server start.
