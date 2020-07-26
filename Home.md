@@ -22,6 +22,8 @@ Arma3Powershell is a module published to help reduce the effort and time it take
 ### Install the PowerShell module
 Open Powershell and run `Install-Module -Name Arma3Powershell`
 
+![](https://raw.githubusercontent.com/CaiusAjiz/Arma3Powershell/Documentation/Images/Install_The_PowerShell_Module.gif)
+
 ### Create an Arma3 Server with New-Arma3Server
 
 ### Run the server
