@@ -19,9 +19,9 @@ Arma3Powershell is a module published to help reduce the effort and time it take
 
 [Install Visual C++ redist](https://www.microsoft.com/en-us/download/details.aspx?id=40784) - Otherwise you get VCOMP120.DLL was not found errors at server start.
 
-### Install the PowerShell module
+### [Install the PowerShell module](https://github.com/CaiusAjiz/Arma3Powershell/wiki#install-the-powershell-module)
 Open Powershell and run `Install-Module -Name Arma3Powershell`
 
-### Create an Arma3 Server with New-Arma3Server
+### [Create an Arma3 Server with New-Arma3Server](https://github.com/CaiusAjiz/Arma3Powershell/wiki#create-an-arma3-server-with-new-arma3server)
 
-### Run the server
+### [Run the server](https://github.com/CaiusAjiz/Arma3Powershell/wiki#run-the-server)
